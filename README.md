@@ -44,7 +44,12 @@ You can download the pretrained models :
   6. [U-Net](https://drive.google.com/file/d/1WOVw3vCBZkN9Nk58Il79gcnI7CoSsWfb/view?usp=sharing)
   
 ## Datasets
-You need to download SHIDC-B-Ki-67-V1.0 dataset by following instructions [here](https://shiraz-hidc.com/service/ki-67-dataset/). You can wether download the pretrianed models and skip the training or perfotrm training from scratch. Table below shows statistics of this dataset.
+To request access to the SHIDC dataset, applicants must send an email using an institutional or academic email address and provide their full name, institutional affiliation, position, and a brief description of the intended research use.
+Requests should be sent to: farzin dot negahbani at gmail
+
+By requesting and accessing the SHIDC dataset, you agree that the data will be used exclusively for scientific research purposes. You will not share, distribute, or provide access to the dataset, in whole or in part, to any third party without prior written permission. You will ensure appropriate data security and confidentiality at all times and comply with all applicable ethical and legal regulations. Any publications or outputs derived from this dataset must appropriately acknowledge the SHIDC dataset and its providers.
+
+Table below shows statistics of this dataset.
 
 <p align="center">    
   <img src="https://github.com/SHIDCenter/PathoNet/blob/master/doc/1.PNG">
